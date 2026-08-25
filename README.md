@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Erijoni 👋
 
-<!--
-**jhoni321/jhoni321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+💼 Atualmente trabalho com E-commerce, Shopify e automações de marketing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tenho contato com HTML e CSS e estou desenvolvendo minha base em programação
+
+🐍 Atualmente aprendendo Python e lógica de programação
+
+🤖 Interesse em Desenvolvimento de Software, Inteligência Artificial e Automação
+
+## 🚀 Atualmente estudando
+
+- Python
+- Lógica de Programação
+- Git e GitHub
+- Desenvolvimento de Software
+- Inteligência Artificial
+
+## 🎯 Objetivo
+
+Estou em transição para a área de tecnologia e utilizo este GitHub para registrar minha evolução, estudos e projetos.
+
+Pretendo desenvolver projetos que unam tecnologia, resolução de problemas e explorar diferentes áreas de tecnologia, que demonstrem minha evolução prática.
